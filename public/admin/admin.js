@@ -1373,7 +1373,7 @@ function renderDiaporamaEditor(container, r) {
     try {
       const url = await pickAndUploadImage(`residences/${r.id}/diaporama`, (s) => (addBtn.textContent = s));
       if (url) {
-        r.diaporama.push({ file: "", caption_fr: "", caption_ar: "", caption_proposed: true, asset: url });
+        r.diaporama.push({ file: "", caption_fr: "", caption_ar: "", caption_proposed: false, asset: url });
         renderList();
       }
     } catch (err) {
