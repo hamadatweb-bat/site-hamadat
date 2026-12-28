@@ -3036,8 +3036,8 @@
     "location_fr": "Said Hamdine, Alger",
     "location_ar": "سعيد حمدين، الجزائر العاصمة",
     "google_maps": "https://maps.app.goo.gl/auuf4RfsT5djsTgw9",
-    "status_fr": "2 appartements disponibles",
-    "status_ar": "2 شقق متاحة",
+    "status_fr": "6 appartements disponibles",
+    "status_ar": "6 شقق متاحة",
     "description_fr": "Au cœur de Saïd Hamdine, Villa OLIVIA séduit par sa façade néoclassique d'une grande noblesse. Cette résidence confidentielle réunit huit appartements : six F4 et deux duplex aux volumes soignés, où chaque détail a été pensé pour allier raffinement et confort. Le marbre naturel Crema Marfil et le parquet naturel y composent des intérieurs chaleureux et intemporels, au sein d'une adresse qui conjugue prestige et art de vivre à Alger.",
     "description_ar": "في قلب سعيد حمدين، في حي بئر مراد رايس الراقي، تأسر فيلا أوليفيا الأنظار بواجهتها النيوكلاسيكية الشامخة. تضم هذه الإقامة الحصرية ثماني شقق: ست شقق من نوع F4 وشقتان دوبلكس، بمساحات مدروسة صُمم فيها كل تفصيل ليجمع بين الرقي والراحة. ويمنح الرخام الطبيعي كريما مارفيل والباركيه الطبيعي المكان أجواءً دافئة وخالدة، في عنوان يجمع بين الهيبة وفن العيش في الجزائر العاصمة.",
     "why_location_fr": "Le choix de Saïd Hamdine s’est imposé naturellement. Situé a Bir Mourad Raïs, à deux pas de Hydra, ce quartier résidentiel recherché offre un cadre calme, sécurisé et verdoyant. Sa position centrale permet un accès rapide aux grands axes routiers, aux pôles d’affaires, aux commerces et aux écoles. C’est une adresse discrète et prisée, gage de qualité de vie et de valeur durable.",
@@ -3116,8 +3116,8 @@
         {
           "name_fr": "F4",
           "name_ar": "F4",
-          "count_fr": "0",
-          "count_ar": "0",
+          "count_fr": "4",
+          "count_ar": "4",
           "detail_text_fr": "",
           "detail_text_ar": "",
           "detail_images": []
@@ -3265,8 +3265,8 @@
       }
     ],
     "progress_percent": 0,
-    "availability_fr": "2 appartements disponibles",
-    "availability_ar": "2 شقق متاحة",
+    "availability_fr": "6 appartements disponibles",
+    "availability_ar": "6 شقق متاحة",
     "avail_open": true,
     "delivered_year": null,
     "cover": "https://l7qoi6bydge2tajh.public.blob.vercel-storage.com/hamadat/residences/olivia/1793709516608-elegante-facade-haussmannienne-au-soleil.jpg"
