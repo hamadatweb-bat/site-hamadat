@@ -3120,7 +3120,10 @@
           "count_ar": "4",
           "detail_text_fr": "",
           "detail_text_ar": "",
-          "detail_images": []
+          "detail_images": [
+            "https://l7qoi6bydge2tajh.public.blob.vercel-storage.com/hamadat/residences/olivia/dispo/0/1798469933223-whatsapp-image-2026-10-19-at-3.47.18-pm-AyXe6E3xwc5Q93lHx4DparmOMCuIY7.jpg",
+            "https://l7qoi6bydge2tajh.public.blob.vercel-storage.com/hamadat/residences/olivia/dispo/0/1798469954152-whatsapp-image-2026-10-19-at-3.47.19-pm-2-bWVfAs1MLL7GxByg8WuQs8BqjUTlPb.jpg"
+          ]
         },
         {
           "name_fr": "Duplex : F5",
