@@ -3727,5 +3727,46 @@
     "avail_open": true,
     "delivered_year": null,
     "cover": "https://l7qoi6bydge2tajh.public.blob.vercel-storage.com/hamadat/residences/locaux-commerciaux/1793780630697-image-chatgpt-27-sept.-2026-10_15_03.jpg"
+  },
+  {
+    "id": "diana",
+    "category": "en_cours",
+    "name": "Diana",
+    "name_ar": "ديانا",
+    "tagline_fr": "Résidence haut standing à Hydra, alliant architecture néoclassique raffinée, prestations de qualité supérieure et confort moderne.",
+    "tagline_ar": "إقامة سكنية راقية بحيدرة، تجمع بين روعة الهندسة المعمارية النيوكلاسيكية وجودة التجهيزات وراحة العيش العصرية.",
+    "location_fr": "Hydra, Alger, Algérie.",
+    "location_ar": "حيدرة، الجزائر العاصمة، الجزائر.",
+    "google_maps": "https://maps.app.goo.gl/Fp4UmQWwTTv7svxL8",
+    "status_fr": "",
+    "status_ar": "",
+    "description_fr": "Villa Diana est une résidence haut standing située à Hydra, alliant architecture néoclassique élégante, volumes généreux et prestations de qualité supérieure. Composée de 7 appartements, elle propose un cadre de vie raffiné, pensé pour offrir confort, intimité et modernité.",
+    "description_ar": "فيلا ديانا إقامة سكنية راقية تقع بحيدرة، تجمع بين روعة الهندسة المعمارية النيوكلاسيكية ورحابة المساحات وجودة التجهيزات. تتكون من 7 شقق سكنية لتوفر إطارًا معيشيًا راقيًا يجمع بين الراحة والخصوصية والحداثة.",
+    "why_location_fr": "Située à Hydra, l'une des adresses résidentielles prisées d'Alger, Villa Diana bénéficie d'un environnement résidentiel harmonieux. Son emplacement offre un cadre privilégié, idéal pour ceux qui recherchent tranquillité, confort et proximité avec les commodités de la capitale.",
+    "why_location_ar": "تقع فيلا ديانا بحيدرة، إحدى المناطق السكنية المميزة بالجزائر العاصمة، ضمن محيط سكني هادئ ومتناسق. يوفر موقعها إطارًا معيشيًا مميزًا يجمع بين الهدوء والراحة والقرب من مختلف المرافق والخدمات بالعاصمة.",
+    "key_numbers": [],
+    "typologies_fr": "F4",
+    "typologies_ar": "F4",
+    "services": [],
+    "quality": [],
+    "dispo": {
+      "intro_fr": "",
+      "intro_ar": "",
+      "typologies": [],
+      "note_fr": "",
+      "note_ar": ""
+    },
+    "youtube": null,
+    "images": {
+      "principale": [],
+      "interieur": []
+    },
+    "diaporama": [],
+    "progress_percent": 0,
+    "availability_fr": "Découvrez prochainement nos différentes typologies d'appartements. Toutes les informations seront disponibles très bientôt.",
+    "availability_ar": "اكتشفوا قريبًا مختلف أنواع شققنا، حيث سيتم توفير جميع التفاصيل والمعلومات الخاصة بها في وقت قريب.",
+    "avail_open": true,
+    "delivered_year": null,
+    "cover": "https://l7qoi6bydge2tajh.public.blob.vercel-storage.com/hamadat/residences/diana/1798467660787-villa-diana-au-coucher-du-soleil-KkVx9NIdnqXABi9ipoWox18WVtJ9RU.jpg"
   }
 ]
